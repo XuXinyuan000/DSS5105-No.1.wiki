@@ -28,7 +28,7 @@ Modeling and Algorithm Development: Approach to NLP, model selection, performanc
 
 Analytical Findings and Recommendations: Visualizations, insights, and recommendations derived from ESG data analysis.
 
-# Data Collection and Preprocessing
+# 4. Data Collection and Preprocessing
 
 Data Sources: ESG reports, Singapore Exchange (SGX) ESG metrics, corporate sustainability reports, etc.
 
@@ -42,7 +42,7 @@ Annotation guidelines for creating a labeled dataset.
 
 Documentation: Record data sources, data transformations, and assumptions.
 
-# Subgroup A: ESG Information Extraction
+# 5. Subgroup A: ESG Information Extraction
 
 NLP Model Development:Model exploration (e.g., Named Entity Recognition, topic modeling, sentiment analysis).
 
@@ -60,7 +60,7 @@ Optional Tasks:Multi-lingual ESG information extraction.
 
 Greenwashing detection algorithms to flag potentially misleading claims.
 
-# Subgroup B: ESG Performance Evaluation and Analysis
+# 6. Subgroup B: ESG Performance Evaluation and Analysis
 
 Scoring System:Aligned with SGX metrics and ESG benchmarks.
 
@@ -78,7 +78,7 @@ Optional Tasks:Predictive modeling for ESG performance forecasting.
 
 Quantitative analysis of the financial impact of ESG scores.
 
-# Technical Implementation
+# 7. Technical Implementation
 
 GitHub Repository Structure:Folder organization for ease of navigation and maintenance.
 
@@ -92,7 +92,7 @@ Optional: docker-compose.yml for multi-service setups.
 
 Unit Tests and Continuous Integration: Ensure code quality, functionality, and resilience.
 
-# Results and Insights
+# 8. Results and Insights
 
 Analytical Findings:Insights into ESG strengths and weaknesses within the industry.
 
@@ -104,7 +104,7 @@ Potential business benefits of adopting stronger ESG practices.
 
 Roadmap for implementing the recommendations.
 
-# Future Work
+# 9. Future Work
 
 Areas for Further Research:Explore alternative data sources (news articles, social media).
 
@@ -116,14 +116,14 @@ Potential Enhancements:Integrate real-time monitoring for ESG data.
 
 Expand dashboards to include comparative performance analysis.
 
-# Lessons Learned
+# 10. Lessons Learned
 Challenges and Solutions:Key challenges encountered and solutions implemented.
 
 Team Dynamics:Collaboration strategies and workflow improvements.
 
 Insights Gained:Technical and non-technical lessons applicable to future projects.
 
-# References and Appendix
+# 11. References and Appendix
 
 References: Cite all external resources, datasets, and ESG frameworks.
 
