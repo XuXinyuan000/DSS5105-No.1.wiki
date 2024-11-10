@@ -28,7 +28,7 @@
 
 > SGX ESG metrics: [SGX](https://cfasocietysingapore.org/wp-content/uploads/2022/07/Response-Paper-on-Starting-with-a-Common-Set-of-Core-ESG-Metrics.pdf)
 
-* Data cleaning and formatting: [data processing](https://docs.google.com/spreadsheets/d/1d2Y9As5RckfwmzxoQZtiAeHOpmK4zpIbjIu-shqgSpI/edit?gid=2144499925#gid=2144499925)
+* Data extraction: [data processing](https://docs.google.com/spreadsheets/d/1d2Y9As5RckfwmzxoQZtiAeHOpmK4zpIbjIu-shqgSpI/edit?gid=2144499925#gid=2144499925)
 
 # 4. Subgroup A: ESG Information Extraction
 
@@ -50,11 +50,19 @@ Greenwashing detection algorithms to flag potentially misleading claims.
 
 # 5. Subgroup B: ESG Performance Evaluation and Analysis
 
-Scoring System:Aligned with SGX metrics and ESG benchmarks.
+* Scoring System: Using the PCA analysis method, the following six indicators were obtained for scoring.
 
-Techniques to handle missing or inconsistent data.
+> 1. Absolute emissions scope, 2. Average training hours per employee, 3. Board independence, 4. Total number of employee, 5. Total water consumption, 6. Women on the board
 
-Data Analysis and Insights:Trends and patterns in ESG performance across companies.
+> > Score E: 0.5 * Absolute emissions + 0.5 * water consumption
+
+> > Score S: Average training hours per employee
+
+> > Score G: 0.5 * Board independence + 0.5 * Women on the board
+
+> > Total ESG Score: 0.4 * Score E + 0.3 * Score S + 0.3 * Score G
+
+* Data Analysis and Insights: Trends and patterns in ESG performance across companies.
 
 Visualization of strengths, weaknesses, and key ESG metrics.
 
