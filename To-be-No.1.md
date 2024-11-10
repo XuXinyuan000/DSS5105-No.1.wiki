@@ -158,8 +158,10 @@ Insights Gained:Technical and non-technical lessons applicable to future project
 
 # 10. References and Appendix
 
-References: Cite all external resources, datasets, and ESG frameworks.
+* **References: **
+
+> Reports: [company ESG reports](https://docs.google.com/spreadsheets/d/1gMk2Z-McP5pPNWonAqaEDYFDy9CS0q0Y/edit?gid=111067792#gid=111067792)
+
+> SGX ESG metrics: [SGX](https://cfasocietysingapore.org/wp-content/uploads/2022/07/Response-Paper-on-Starting-with-a-Common-Set-of-Core-ESG-Metrics.pdf)
 
 Appendix:Additional technical documentation and explanations.
-
-ESG metrics and data dictionary.
