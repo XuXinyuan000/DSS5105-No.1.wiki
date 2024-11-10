@@ -10,25 +10,25 @@
 
 # 2. Project Structure
 
-* Collaborative Phase: Data collection, preprocessing, Front-end webpage development, Back-end modeling and visualization creation, NLP model training, and annotation for initial model training.
+* **Collaborative Phase:** Data collection, preprocessing, Front-end webpage development, Back-end modeling and visualization creation, NLP model training, and annotation for initial model training.
 
-* Selected industry: Finance
+* **Selected industry:** Finance
 
-* Subgroup A: Focus on developing the NLP-based ESG information extraction algorithm.
+* **Subgroup A:** Focus on developing the NLP-based ESG information extraction algorithm.
 
-* Subgroup B: Focus on ESG performance evaluation, scoring system, and data analysis.
+* **Subgroup B:** Focus on ESG performance evaluation, scoring system, and data analysis.
 
 * Final Deliverables: Production-ready code, slide presentation, and a short video presentation.
 
 # 3. Data Collection and Preprocessing
 
-* Data Sources: ESG reports, Singapore Exchange (SGX) ESG metrics, corporate sustainability reports, etc.
+* **Data Sources:** ESG reports, Singapore Exchange (SGX) ESG metrics, corporate sustainability reports, etc.
 
 > Reports: [company ESG reports](https://docs.google.com/spreadsheets/d/1gMk2Z-McP5pPNWonAqaEDYFDy9CS0q0Y/edit?gid=111067792#gid=111067792)
 
 > SGX ESG metrics: [SGX](https://cfasocietysingapore.org/wp-content/uploads/2022/07/Response-Paper-on-Starting-with-a-Common-Set-of-Core-ESG-Metrics.pdf)
 
-* Data extraction: [data processing](https://docs.google.com/spreadsheets/d/1d2Y9As5RckfwmzxoQZtiAeHOpmK4zpIbjIu-shqgSpI/edit?gid=2144499925#gid=2144499925)
+* **Data extraction:** [data processing](https://docs.google.com/spreadsheets/d/1d2Y9As5RckfwmzxoQZtiAeHOpmK4zpIbjIu-shqgSpI/edit?gid=2144499925#gid=2144499925)
 
 # 4. Subgroup A: ESG Information Extraction
 
@@ -50,7 +50,7 @@ Greenwashing detection algorithms to flag potentially misleading claims.
 
 # 5. Subgroup B: ESG Performance Evaluation and Analysis
 
-* Scoring System: Using the PCA analysis method, the following six indicators were obtained for scoring.
+* **Scoring System:** Using the PCA analysis method, the following six indicators were obtained for scoring.
 
 > 1. Absolute emissions scope, 2. Average training hours per employee, 3. Board independence, 4. Total number of employee, 5. Total water consumption, 6. Women on the board
 
@@ -62,7 +62,7 @@ Greenwashing detection algorithms to flag potentially misleading claims.
 
 > > Total ESG Score: 0.4 * Score E + 0.3 * Score S + 0.3 * Score G
 
-* Data Analysis and Insights: Trends and patterns in ESG performance across companies.
+* **Data Analysis and Insights:** Trends and patterns in ESG performance across companies.
 
 Visualization of strengths, weaknesses, and key ESG metrics.
 
