@@ -158,7 +158,7 @@ Insights Gained:Technical and non-technical lessons applicable to future project
 
 # 10. References and Appendix
 
-* **References: **
+* **References:**
 
 > Reports: [company ESG reports](https://docs.google.com/spreadsheets/d/1gMk2Z-McP5pPNWonAqaEDYFDy9CS0q0Y/edit?gid=111067792#gid=111067792)
 
