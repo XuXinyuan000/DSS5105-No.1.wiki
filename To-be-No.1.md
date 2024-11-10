@@ -4,7 +4,7 @@
 
 * **Objective:** Develop a system to automate the extraction of ESG data from unstructured reports and provide insights on ESG performance within a selected industry.
 
-* **Team Composition:** Xu Xinyuan, Cheng Yexuan, Tang Yunpeng, Yan Zhifei, Liu Yiming, Cai Danni, Chen Zhaoqi, Lu Yunyi.
+* **Team Member:** Xu Xinyuan, Cheng Yexuan, Tang Yunpeng, Yan Zhifei, Liu Yiming, Cai Danni, Chen Zhaoqi, Lu Yunyi.
 
 * **Importance:** As ESG metrics are increasingly vital for stakeholders, this project aims to standardize ESG data extraction and evaluation across companies to facilitate comparability and drive corporate sustainability.
 
