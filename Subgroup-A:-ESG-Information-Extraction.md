@@ -2,7 +2,7 @@
 
 First, we extract all text content from the PDF document. This step involves the following sub-steps:
 
-* ** OCR (Optical Character Recognition):** If the PDF contains scanned or image-based text, OCR is used to convert images into recognizable text. Tools like Tesseract OCR or AWS Textract can handle this task, ensuring all content, even from image segments, is accurately captured.
+* **OCR (Optical Character Recognition):** If the PDF contains scanned or image-based text, OCR is used to convert images into recognizable text. Tools like Tesseract OCR or AWS Textract can handle this task, ensuring all content, even from image segments, is accurately captured.
 
 * **Text Preprocessing:** After OCR, the text undergoes preprocessing to remove unnecessary whitespace, page breaks, and special characters, ensuring standardized formatting. This step ensures high-quality text for subsequent indicator extraction.
 
