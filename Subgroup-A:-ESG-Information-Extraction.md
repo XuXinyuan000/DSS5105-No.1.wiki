@@ -1,19 +1,57 @@
-1、pdf所有内容转化成文本（用ocr），提取2个indicator（识别关键词出现次数，检索）
-2、pdf表格通过gmft提出来，metadata，text embedding model把元数据变成向量形式，与自己的数据库比较余弦相似度，给每个indicator匹配五个相似度最高的table，然后连接openai api
-提取12个indicator
+# 1. Converting PDF Content to Text
 
-NLP Model Development:Model exploration (e.g., Named Entity Recognition, topic modeling, sentiment analysis).
+First, we extract all text content from the PDF document. This step involves the following sub-steps:
 
-Model selection and rationale.
+* ** OCR (Optical Character Recognition):** If the PDF contains scanned or image-based text, OCR is used to convert images into recognizable text. Tools like Tesseract OCR or AWS Textract can handle this task, ensuring all content, even from image segments, is accurately captured.
 
-Custom pipelines for identifying and categorizing ESG-related data.
+* **Text Preprocessing:** After OCR, the text undergoes preprocessing to remove unnecessary whitespace, page breaks, and special characters, ensuring standardized formatting. This step ensures high-quality text for subsequent indicator extraction.
 
-Model Evaluation:Accuracy and reliability metrics.
+# 2. Extracting Key Indicators
 
-Cross-validation against existing ESG standards (e.g., SGX).
+Once the text is processed, we identify the document's relevant key indicators using the following steps:
 
-Continuous learning to adapt to new reporting standards.
+* **Keyword Search:** Based on predefined key indicators (or a keyword list), we perform keyword searches to count the frequency of each keyword, identifying the main indicators potentially present in the document.
 
-Optional Tasks:Multi-lingual ESG information extraction.
+* **NLP Model Annotation:** We can use an NLP model (e.g., BERT, spaCy) for text tagging and Named Entity Recognition (NER) to pinpoint specific indicators with semantic relevance in the document.
 
-Greenwashing detection algorithms to flag potentially misleading claims.
+# 3. Extracting Tables from the PDF
+
+Tables in the PDF often contain critical indicator data. We use table extraction methods to isolate and prepare tables for analysis, with the following process:
+
+* **Table Extraction Tools:** Tools such as Camelot, Tabula-py, or GMFT can be used to automate table extraction. This ensures that each table's structure and data values are preserved.
+
+* **Generating Table Metadata:** Metadata is created for each extracted table, including location (page number and position), table title, column names, and row and column counts. These metadata are essential for identifying and contextualizing each table for the next steps.
+
+# 4. Vectorizing Table Metadata
+
+After extracting tables and their metadata, we convert this information into vector format for similarity matching. The process is as follows:
+
+* **Using a Text Embedding Model:** A text embedding model (e.g., OpenAI's Embedding API or Sentence-BERT) transforms table metadata into vectors. These vectors capture semantic information, enabling similarity matching in a high-dimensional vector space.
+
+# 5. Similarity Matching and Table Retrieval
+
+With metadata vectors available, we search for similar tables in our database to find the most relevant ones for each indicator. The steps are:
+
+* **Cosine Similarity Calculation:** Using a cosine similarity algorithm, we identify the most similar tables in our database, selecting five tables with the highest similarity score for each indicator. These tables represent data sources most likely aligned with each indicator.
+
+* **Table Filtering:** Based on similarity scores, we select the top five tables, ensuring they closely relate to the key indicators. A similarity threshold can be set to refine the matching results further.
+
+# 6. Indicator Expansion and API Integration
+
+To gather additional indicators, we use the OpenAI API for further analysis of matched tables:
+
+* **API Integration for Indicator Extraction:** After finding the most relevant tables, we use the OpenAI API to analyze the table content and automatically extract additional indicators. This process aims to extract up to 12 indicators, providing a broader set of features for analysis.
+
+* **Data Integration:** The extracted indicators are combined with the original indicators to form a comprehensive indicator set for subsequent data analysis and decision-making.
+
+# Technology Stack and Tools
+
+> OCR: Tesseract, AWS Textract
+
+> Table Extraction: Camelot, Tabula-py, GMFT
+
+> Text Embedding: Sentence-BERT, OpenAI Embedding API
+
+> Similarity Matching: Cosine Similarity Algorithm
+
+> API Integration: OpenAI API for indicator expansion
