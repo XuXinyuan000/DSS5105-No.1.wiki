@@ -32,7 +32,7 @@
 
 # 4. Subgroup A: ESG Information Extraction
 
-NLP: [NLP](https://github.com/XuXinyuan000/DSS5105-No.1.wiki.git)
+NLP: [NLP](https://github.com/XuXinyuan000/DSS5105-No.1/wiki/Subgroup-A:-ESG-Information-Extraction)
 
 # 5. Subgroup B: ESG Performance Evaluation and Analysis
 
