@@ -50,7 +50,8 @@ NLP: [NLP](https://github.com/XuXinyuan000/DSS5105-No.1/wiki/Subgroup-A:-ESG-Inf
 
 * **Data Analysis and Insights:** 
 
-![Data Description](<a href="https://sm.ms/image/PLbkiTBsVqFlzRv" target="_blank"><img src="https://s2.loli.net/2024/11/10/PLbkiTBsVqFlzRv.png" ></a>)
+Data Description
+(<a href="https://sm.ms/image/PLbkiTBsVqFlzRv" target="_blank"><img src="https://s2.loli.net/2024/11/10/PLbkiTBsVqFlzRv.png" ></a>)
 
 > The table provides summary statistics for several variables related to ESG (Environmental, Social, and Governance) scores and financial metrics across 16 records. The variables include:
 
