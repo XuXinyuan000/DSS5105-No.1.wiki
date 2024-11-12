@@ -168,4 +168,4 @@ Insights Gained:Technical and non-technical lessons applicable to future project
 
 > SGX ESG metrics: [SGX](https://cfasocietysingapore.org/wp-content/uploads/2022/07/Response-Paper-on-Starting-with-a-Common-Set-of-Core-ESG-Metrics.pdf)
 
-Appendix:Additional technical documentation and explanations.
+> Reference：[https://arxiv.org/html/2312.17264v1/#S1](ESGReveal: An LLM-based approach for extracting structured data from ESG reports)
