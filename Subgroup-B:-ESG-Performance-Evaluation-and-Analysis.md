@@ -14,7 +14,7 @@ Using the PCA analysis method, the following six indicators were obtained for sc
 
 # 2. Data Analysis and Insights:
 
-* Data Description：
+* **Data Description:**
 
 <a href="https://sm.ms/image/PLbkiTBsVqFlzRv" target="_blank"><img src="https://s2.loli.net/2024/11/10/PLbkiTBsVqFlzRv.png" ></a>
 
@@ -38,7 +38,7 @@ The table provides summary statistics for several variables related to ESG (Envi
 
 > PE - Price-to-Earnings ratio.
 
-* Insights:
+* **Insights:**
 
 > **Yearly Data:** The data spans from 2019 to 2023, with the median and most frequent data year being 2023, suggesting a recent concentration of observations.
 
