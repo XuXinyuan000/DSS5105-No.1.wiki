@@ -1,3 +1,8 @@
+# Overview
+
+![image](https://github.com/user-attachments/assets/50ef9992-d73e-4241-aca5-57abb7143db7)
+
+
 # 1. Converting PDF Content to Text
 
 First, we extract all text content from the PDF document. This step involves the following sub-steps:
@@ -55,3 +60,5 @@ To gather additional indicators, we use the OpenAI API for further analysis of m
 > Similarity Matching: Cosine Similarity Algorithm
 
 > API Integration: OpenAI API for indicator expansion
+
+> Reference: [ESGReveal: An LLM-based approach for extracting structured data from ESG reports](https://arxiv.org/html/2312.17264v1/#S1)
