@@ -54,36 +54,16 @@ Unit Tests and Continuous Integration: Ensure code quality, functionality, and r
 
 # 7. Results and Insights
 
-Analytical Findings:Insights into ESG strengths and weaknesses within the industry.
+[Results and Future Work](https://github.com/XuXinyuan000/DSS5105-No.1/wiki/Results-and-Future-Work)
 
-Common industry-wide challenges and areas for improvement.
-
-Recommendations:Prioritized action items based on findings.
-
-Potential business benefits of adopting stronger ESG practices.
-
-Roadmap for implementing the recommendations.
-
-# 8. Future Work
-
-Areas for Further Research:Explore alternative data sources (news articles, social media).
-
-Adapt the extraction model for additional ESG metrics.
-
-Scalability: Steps for expanding the system to other industries or additional ESG metrics.
-
-Potential Enhancements:Integrate real-time monitoring for ESG data.
-
-Expand dashboards to include comparative performance analysis.
-
-# 9. Lessons Learned
+# 8. Lessons Learned
 Challenges and Solutions:Key challenges encountered and solutions implemented.
 
 Team Dynamics:Collaboration strategies and workflow improvements.
 
 Insights Gained:Technical and non-technical lessons applicable to future projects.
 
-# 10. References and Appendix
+# 9. References and Appendix
 
 * **References:**
 
