@@ -12,6 +12,9 @@ Using the PCA and Correlation analysis method, the following six indicators were
 
 > Total ESG Score: 0.4 * Score E + 0.3 * Score S + 0.3 * Score G
 
+**Rating:** According to MSCI Rating Methodology. 
+[MSCI](https://www.msci.com/documents/1296102/34424357/MSCI+ESG+Ratings+Methodology.pdf)
+
 # 2. Data Analysis and Insights:
 
 * **Data Description:**
