@@ -1,5 +1,3 @@
-# Analytical Findings
-
 **1. Insights into ESG Strengths and Weaknesses Within the Financial Industry:**
 
 * **Strengths:**
@@ -48,7 +46,7 @@ Client Impact Measurement: Limited systems in place to measure the downstream im
 
 **2. Potential Business Benefits of Adopting Stronger ESG Practices:**
 
-* **Competitive Advantage:**Financial institutions with strong ESG frameworks attract impact-focused investors and clients.
+* **Competitive Advantage:** Financial institutions with strong ESG frameworks attract impact-focused investors and clients.
 
 * **Enhanced Risk Management:** Early adoption of climate risk models reduces exposure to regulatory penalties and financial losses from environmental crises.
 
