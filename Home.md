@@ -57,11 +57,64 @@ Unit Tests and Continuous Integration: Ensure code quality, functionality, and r
 [Results and Future Work](https://github.com/XuXinyuan000/DSS5105-No.1/wiki/Results-and-Future-Work)
 
 # 8. Lessons Learned
-Challenges and Solutions:Key challenges encountered and solutions implemented.
 
-Team Dynamics:Collaboration strategies and workflow improvements.
+## Challenges and Solutions
 
-Insights Gained:Technical and non-technical lessons applicable to future projects.
+**1. Key Challenges Encountered:**
+
+* **Data Inconsistency:** ESG data from financial institutions varied widely in format, granularity, and quality, making standardization a significant challenge.
+
+* **Solution:** Implemented a preprocessing pipeline with automated data cleaning and normalization tools to ensure consistency across datasets.
+
+* **Scope 3 Emissions Analysis:** Limited data availability and complexity in calculating financed emissions posed obstacles.
+
+* **Solution:** Developed proxy models to estimate financed emissions using industry benchmarks and available client data.
+
+* **Integration of Multi-Disciplinary Expertise:** Bridging technical expertise (e.g., machine learning) with domain knowledge (e.g., ESG frameworks) required iterative adjustments to align goals.
+
+* * Solution: Regular cross-functional meetings and a shared knowledge repository facilitated alignment and knowledge sharing.
+
+**2. Technological Challenges:**
+
+* Extracting meaningful insights from unstructured data such as ESG reports and PDFs was computationally intensive.
+
+* * Solution: Leveraged advanced NLP techniques like fine-tuned BERT models and optimized OCR tools to improve extraction accuracy.
+
+## Team Dynamics
+
+**1. Collaboration Strategies:**
+
+* **Communication:** Weekly stand-ups and task management tools (e.g., Trello) ensured transparency in progress and challenges.
+
+* **Role Clarity:** Clear division of responsibilities (e.g., NLP extraction, governance analysis) reduced duplication of effort and fostered efficiency.
+
+* **Feedback Loops:** Frequent peer reviews of models and outputs identified gaps early, enabling continuous improvement.
+
+**2. Workflow Improvements:**
+
+* Adopted an Agile methodology, allowing flexibility to iteratively refine the project deliverables.
+
+* Established clear milestones for each sub-group (e.g., extraction pipeline readiness, ESG scoring framework implementation) to track progress effectively.
+
+## Insights Gained
+
+**1. Technical Lessons:**
+
+* The importance of robust preprocessing in NLP tasks: Effective text cleaning and table detection dramatically improved downstream model performance.
+
+* Scalability of models: Early consideration of modular design allowed the system to adapt to new data sources and additional ESG metrics.
+
+**2. Non-Technical Lessons:**
+
+* Stakeholder engagement: Understanding the diverse perspectives and expectations of financial industry stakeholders was crucial for designing relevant and impactful solutions.
+
+* Value of cross-disciplinary expertise: Collaboration between technical experts and ESG domain specialists enriched the final outputs and ensured practical applicability.
+
+**3. Broader Implications:**
+
+* ESG data standardization remains a pressing industry-wide need, underlining the importance of continued advocacy for unified reporting frameworks.
+
+* The financial industry’s pivotal role in global sustainability highlights the broader impact of improving ESG practices through innovative tools and analytics.
 
 # 9. References and Appendix
 
