@@ -1,6 +1,6 @@
 # 1. Scoring System:
 
-Using the PCA analysis method, the following six indicators were obtained for scoring.
+Using the PCA and Correlation analysis method, the following six indicators were obtained for scoring.
 
 > 1.Absolute emissions scope, 2. Average training hours per employee, 3. Board independence, 4. Total number of employee, 5. Total water consumption, 6. Women on the board
 
