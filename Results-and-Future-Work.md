@@ -56,7 +56,7 @@ Client Impact Measurement: Limited systems in place to measure the downstream im
 
 # Future Work
 
-**Areas for Further Research**
+## Areas for Further Research
 
 **1. Explore Alternative Data Sources:**
 
@@ -72,7 +72,7 @@ Include metrics specific to the financial industry, such as financed emissions, 
 
 Develop industry-specific taxonomies for categorizing ESG risks and opportunities, ensuring alignment with frameworks like the Task Force on Climate-related Financial Disclosures (TCFD).
 
-**Scalability**
+## Scalability
 
 **1. Steps for Expanding the System to Other Industries or Additional ESG Metrics:**
 
@@ -84,7 +84,7 @@ Develop industry-specific taxonomies for categorizing ESG risks and opportunitie
 
 * Tailor models for region-specific ESG priorities, such as climate resilience in Asia-Pacific or diversity in leadership in North America.
 
-**Potential Enhancements**
+## Potential Enhancements
 
 **1. Integrate Real-Time Monitoring for ESG Data:**
 
@@ -104,7 +104,7 @@ Develop industry-specific taxonomies for categorizing ESG risks and opportunitie
 
 * Offer actionable insights to financial institutions for optimizing portfolios based on emerging ESG risks and opportunities.
 
-**Emerging Technologies**
+## Emerging Technologies
 
 * **Blockchain for ESG Tracking:** Explore the use of blockchain for transparent and immutable tracking of ESG data across financial portfolios.
 
