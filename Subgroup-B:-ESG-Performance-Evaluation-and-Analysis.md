@@ -70,6 +70,6 @@ Correlation between ESG Scores and Financial Performance:
 
 > Scoring: [Scoring](https://github.com/XuXinyuan000/DSS5105-No.1/blob/main/Sub_B.html)
 
-> Reports: [company ESG reports](https://docs.google.com/spreadsheets/d/1gMk2Z-McP5pPNWonAqaEDYFDy9CS0q0Y/edit?gid=111067792#gid=111067792)
+> Reports: [company ESG reports](https://github.com/XuXinyuan000/DSS5105-No.1/tree/main/Report)
 
 > SGX ESG metrics: [SGX](https://cfasocietysingapore.org/wp-content/uploads/2022/07/Response-Paper-on-Starting-with-a-Common-Set-of-Core-ESG-Metrics.pdf)
