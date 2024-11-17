@@ -63,4 +63,6 @@ To gather additional indicators, we use the OpenAI API for further analysis of m
 
 > Select Indicators：[Select Indicators](https://github.com/XuXinyuan000/DSS5105-No.1/blob/main/Indicator_selection.html)
 
+> Cross Validation: [Cross Validation and Confidence Score](https://github.com/XuXinyuan000/DSS5105-No.1/blob/main/Cross_Validation.ipynb)
+
 > Reference: [ESGReveal: An LLM-based approach for extracting structured data from ESG reports](https://arxiv.org/html/2312.17264v1/#S1)
